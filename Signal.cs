@@ -55,7 +55,7 @@ namespace Signal
             
             Thread.Sleep(1000);
             
-            // 1 страница
+            
             
            
            }
