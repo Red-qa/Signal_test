@@ -136,8 +136,7 @@ namespace Signal
             _addressString.SendKeys(Keys.Enter);
 
             WaitMainWindow();
-            //Thread.Sleep(3000);
-            //Debug.WriteLine(_session.Title);
+           
              
             _Main = _session.FindElementByName("Главная");
             _Analize = _session.FindElementByName("Аналитика");
